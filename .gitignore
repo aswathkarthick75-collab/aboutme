@@ -1,0 +1,64 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Node
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+build/
+**/build/
+package-lock.json.backup
+yarn.lock.backup
+
+# Vite / React
+.vite/
+**/.vite/
+dist-ssr/
+*.local
+
+# Electron & Bundler
+release/
+**/release/
+out/
+**/out/
+release-artifacts/
+mac-*/
+win-*/
+linux-*/
+app-update.yml
+*.upd
+*.exe
+*.dmg
+*.app
+*.zip
+
+# Environment
+.env
+**/.env*
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+.DS_Store
+Thumbs.db
+Desktop.ini
+desktop.ini
+
+# Testing & Linting
+coverage/
+.eslintcache
+.parcel-cache
+
+# Project specific
+tmp/
+/tmp/
+!/Team-C-Frontend-main/
